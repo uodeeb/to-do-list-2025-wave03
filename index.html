@@ -4,12 +4,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/css/styles.css">
-    <title>Document</title>
+    <title>Taskit App</title>
 </head>
 <body>
-    
-
-
+    <div id="container">
+        <header id="hd">
+            <img src="/images/taskit-logo-trans.png" alt="App Logo">
+            <h1 id="head">Your Daily Task Companion</h1>
+        </header>
+        <main id="mn">
+            <section id="mn__section01" class="mn__section">
+                <h2>Welcome to Taskit</h2>
+                <p>Organize your tasks efficiently and boost your productivity with Taskit.</p>
+                <form id="task__form">
+                  <label for="task">Task:</label>
+                  <input type="text" name="task" id="task" placeholder="Enter your task here">
+                  <label for="due-date">Due Date:</label>
+                  <input type="date" name="due-date" id="due__date">
+                  <input type="submit" value="Add Task" id="add__task">
+                </form>
+            </section>
+            <section id="mn__section02" class="mn__section">
+                <h2>Your Tasks</h2>
+                <div id="filter__controls">
+                    <button id="all__tasks">All Tasks</button>
+                    <button id="completed__tasks">Completed Tasks</button>
+                    <button id="pending__tasks">Pending Tasks</button>
+                </div>
+                <ul id="task__list">
+                  <!-- Task items will be dynamically added here -->
+                </ul>
+                <!-- test event delegation -->
+                 <!-- <div id="dad">
+                    DAD
+                    <div id="son">
+                        SON
+                        <button id="grand__son">Grandson</button>
+                    </div>
+                 </div> -->
+            </section>
+        </main>
+        <footer id="ft">
+            <p>All Rights Reserved &copy; 2025</p>
+        </footer>
+    </div>
     <script src="/js/index.js"></script>
 </body>
 </html>
